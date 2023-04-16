@@ -7,7 +7,7 @@
 
 ## Introduction:
 Before going into the project data first we need to understand "What is a robot?".
-! [Humanoid Robot] (https://www.britannica.com/technology/machine)
+
 * Robot, any automatically operated machine that replaces human effort, though it may not resemble human beings in appearance or perform functions in a 
   humanlike manner.
 * Automate manual or repetitive activities in corporate or industrial settings.
@@ -27,18 +27,4 @@ Robots can also make music, monitor shorelines for dangerous predators, help wit
 
 ### FEW EXAMPLES OF THE ROPE WALKING BOT/WALKING BOT 
 
-                           ![RWB](https://mashable.com/video/robot-tightrope-walker-hyq-italian-institute-of-technology)
-
-         ![RWB](https://imechewebresources.blob.core.windows.net/imeche-web-content/images/default-source/pe-news/233311.jpg?sfvrsn=b11e8312_0)
                           
-
-
-
-
-
-
-
-
-
-
-
