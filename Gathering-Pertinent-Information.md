@@ -52,8 +52,11 @@ Robots can also make music, monitor shorelines for dangerous predators, help wit
 
 REFERENCE:--
 https://www.arrow.com/en/research-and-events/articles/ultrasonic-sensors-how-they-work-and-how-to-use-them-with-arduino
+
 https://www.thomasnet.com/articles/machinery-tools-supplies/pneumatic-actuators/
+
 https://www.instructables.com/circuits/arduino/projects/
+
 https://grabcad.com/
 
 
