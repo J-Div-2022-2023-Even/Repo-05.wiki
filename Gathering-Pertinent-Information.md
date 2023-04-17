@@ -21,7 +21,7 @@ Robots can also make music, monitor shorelines for dangerous predators, help wit
 ## What is rope climbing bot?
 * A rope climbing bot is a type of robot designed to climb up vertical or angled ropes using a gripping mechanism. These bots are used in various 
   applications, including industrial inspection and maintenance, search and rescue operations, and military operations. Rope climbing bots typically have 
-  a compact and lightweight design, allowing them to be easily transported to different locations. 
+  a compact and lightweight design, allowing them to be easily transported to different locations.
 
 
 ## Importance of Rope Walking Bot/Walking bot:
