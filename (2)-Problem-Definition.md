@@ -12,11 +12,11 @@
 | 10 | On what basis will the bot be used? | Climbing, weightlifting, and also might be made use as a cutter. |   |   ✓   |  
 | 11 | What should be the weight of the bot? | Less than 4 kg |   |  |  ✓   | 
 | 12 | What should be the size of the bot? | 2Sqft |   |  | ✓   | 
-| 13 | Should the machine use multiple colors? | at least 3 colours |   |  | ✓   | 
-| 14 | What is the budget of the bot? | Rs : 5000 |   |   |✓   | 
+| 13 | Should the machine use multiple colors? | at least 3 colors |   |  | ✓   | 
+| 14 | What is the budget of the bot? | Rs: 5000 |   |   |✓   | 
 | 15 | Does it have to contain a sensor? | yes |     ✓ | |  | 
-| 16 | How man functions it than to perform | 2 functions |   |   |✓   | 
-| 17 | What should be the speed of bot | Maximum the speed | ✓  |   |   | 
-| 18 | Do you need up climbing bot or down climbing bot | up |   |   |  ✓ |
-| 19 | How much thickness should be the rope | 5 - 10 mm diameter | ✓  |   |   | 
-| 17 | How far distance the robot has to travel? | 0.5 - 1 m | ✓  |   |   | 
+| 16 | How man functions it than to perform? | 2 functions |   |   |✓   | 
+| 17 | What should be the speed of bot? | Maximum the speed | ✓  |   |   | 
+| 18 | Do you need up climbing bot or down climbing bot? | Up |   |   |  ✓ |
+| 19 | How much thickness should be the rope? | 5 - 10 mm diameter | ✓  |   |   | 
+| 20 | How far distance the robot has to travel? | 0.5 - 1 m | ✓  |   |   | 
