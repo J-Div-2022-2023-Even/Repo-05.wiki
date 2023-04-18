@@ -8,5 +8,5 @@
 | 6 | What is the duration you want the bot to be prepared? | 3 months |    |    |   ✓   |
 | 7 | Which do you emphasize more, accuracy or time consumption? | Accuracy, but try to balance both | ✓ |
 | 8 | Do you want a battery backup? | Yes, at least 1 hour |   |    |   ✓   |
-| 9 | Do you want the bot to carry lighter or heavier things? | Most of the time lighter | ✓ |   
+| 9 | Do you want the bot to carry lighter or heavier things? | Most of the time lighter | ✓ |   ✓   |  
 | 10 | On what basis will the bot be used? | Climbing, weightlifting and also might be made use as a cutter. |   |   ✓   |  
