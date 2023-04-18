@@ -18,3 +18,5 @@
 | 16 | How man functions it than to perform | 2 functions |   |   |✓   | 
 | 17 | What should be the speed of bot | Maximum the speed | ✓  |   |   | 
 | 18 | Do you need up climbing bot or down climbing bot | up |   |   |  ✓ |
+| 19 | How much thickness should be the rope | 5 - 10 mm diameter | ✓  |   |   | 
+| 17 | How far distance the robot has to travel? | 0.5 - 1 m | ✓  |   |   | 
