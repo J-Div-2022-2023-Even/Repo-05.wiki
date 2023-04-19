@@ -16,6 +16,7 @@
 | 14 | What should be the speed of the bot? | Maximum the speed | ✓  |   |   | 
 | 15 | Do you need an up-climbing bot or a down-climbing bot? | Up |   |   |  ✓ |
 | 16 | Does it has to be one-directional? | yes |   |   | ✓  | 
+| 17 | Do you need a sensor that detects an obstacle in its path? | yes |  ✓ |   |   |
 
 
 # Problem definition
