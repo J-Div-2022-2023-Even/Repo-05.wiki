@@ -16,3 +16,8 @@
 | 14 | What should be the speed of the bot? | Maximum the speed | ✓  |   |   | 
 | 15 | Do you need an up-climbing bot or a down-climbing bot? | Up |   |   |  ✓ |
 | 16 | Does it has to be one-directional? | yes |   |   | ✓  | 
+
+
+# Problem definition
+
+Design a semi-automatic Rope climbing bot, which can climb properly, it should be portable, and user-friendly and it should consist of a sensor that detects the obstacles in its path. The bot Should be as compact as possible and should be made of any lighter material to reduce its weight and it should be safe for children. It should be unidirectional and the overall weight of the bot should be less than 4 kg. This robot should be completed within 4 months and The project is expected to cost less than 5000 rs. the robot should be able to climb up the rope and this can also be used as a cutter or weightlifting
