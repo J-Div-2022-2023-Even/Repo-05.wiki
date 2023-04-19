@@ -9,7 +9,7 @@
 | 7 | Do you want the bot to carry lighter or heavier things? | Lighter | ✓ |   ✓   |  
 | 8 | On what basis will the bot be used? | Climbing, weightlifting, and also might be made use as a cutter. |   |   ✓   |  
 | 9 | What should be the weight of the bot? | Less than 4 kg |   |  |  ✓   | 
-| 10 | Should the machine use multiple colors? | at least 3 colors |   |  | ✓   | 
+| 10 | Should the machine use multiple colors? | at least 2 colors |   |  | ✓   | 
 | 11 | What is the budget of the bot? | Rs: 5000 |   |   |✓   | 
 | 12 | Does it have to contain a sensor? | yes |     ✓ | |  | 
 | 13 | How man functions it than to perform? | 2 functions |   |   |✓   | 
