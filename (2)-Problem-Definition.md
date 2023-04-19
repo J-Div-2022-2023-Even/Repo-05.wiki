@@ -16,7 +16,7 @@
 | 14 | What is the budget of the bot? | Rs: 5000 |   |   |✓   | 
 | 15 | Does it have to contain a sensor? | yes |     ✓ | |  | 
 | 16 | How man functions it than to perform? | 2 functions |   |   |✓   | 
-| 17 | What should be the speed of bot? | Maximum the speed | ✓  |   |   | 
-| 18 | Do you need up climbing bot or down climbing bot? | Up |   |   |  ✓ |
-| 19 | How much thickness should be the rope? | 5 - 10 mm diameter | ✓  |   |   | 
+| 17 | What should be the speed of the bot? | Maximum the speed | ✓  |   |   | 
+| 18 | Do you need an up-climbing bot or a down-climbing bot? | Up |   |   |  ✓ |
+| 19 | Does it has to be one-directional? | yes |   |   | ✓  | 
 | 20 | How far distance the robot has to travel? | 0.5 - 1 m | ✓  |   |   | 
