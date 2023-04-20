@@ -6,7 +6,7 @@
 | 4 | Would you like this bot to be user-friendly? | Normal | ✓ |
 | 5 | What is the duration you want the bot to be prepared for? | 3 months |    |    |   ✓   |
 | 6 | Which do you emphasize more, accuracy or time consumption? | Accuracy, but try to balance both | ✓ |
-| 7 | Do you want the bot to carry lighter or heavier things? | Lighter | ✓ |   ✓   |  
+| 7 | Do you want the bot to carry lighter or heavier things? | Lighter | ✓ |   |   |  
 | 8 | On what basis will the bot be used? | Climbing, weightlifting, and also might be made use as a cutter. |   |   ✓   |  
 | 9 | What should be the weight of the bot? | Less than 4 kg |   |  |  ✓   | 
 | 10 | Should the machine use multiple colors? | at least 2 colors |   |  | ✓   | 
