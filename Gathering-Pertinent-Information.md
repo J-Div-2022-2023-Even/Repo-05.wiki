@@ -1,9 +1,6 @@
-#  Rope Walking Bot
-
-## Need Statement: Rope Walking Bot
 
 
-
+#  Need Statement: Rope Climbing Bot
 
 ## Introduction:
 Before going into the project data first, we need to understand "What is a robot?".
@@ -19,32 +16,33 @@ Before going into the project data first, we need to understand "What is a robot
 Robots can also make music, monitor shorelines for dangerous predators, help with search and rescue, and even assist with food preparation.
 
 ## What is rope climbing bot?
-* A rope climbing bot is a type of robot designed to climb up vertical or angled ropes using a gripping mechanism. These bots are used in various 
-  applications, including industrial inspection and maintenance, search and rescue operations, and military operations. Rope climbing bots typically have 
-  a compact and lightweight design, allowing them to be easily transported to different locations.
-  Rope climbing robot is one of many kinds of mobile robots that can maneuver in the environment using a locomotion mechanism. 
-  Rope climbing robots can move over the rope/wire using a specially designed locomotion mechanism. 
-  The project aims to design and develop a rope climbing robot that can travel over the rope steadily and easily with inclination upto 45 degree. 
-  The robot has a facility to adjust the rope tension which may get lost over the period of time. A rope climbing robot can be used at places such as 
-  detecting faults in voltage transmission lines, to transfer any necessity during calamity or disaster from one place to another and record any event 
-  from various angles.
-  The robot can inspect the wire rope at any height which is dangerous for humans to do. 
-  This Rope climbing bot is used to climb ropes in an easy and efficient manner to reduce manual labour.Motorised rollers are used for climbing and a 
-  leadscrew is used for the gripping.
+* Rope climbing bots are robots designed to climb vertical or angled ropes and are used in applications such as industrial inspection, search and rescue, 
+  and military operations. They are compact and lightweight for easy transport.
+* Rope climbing robots are a type of mobile robot that use a specially designed mechanism to move in various environments.
+* These robots are equipped with a locomotion mechanism that enables them to move over ropes/wires with inclinations up to 45 degrees.
+* The primary objective of the project is to design and develop a rope climbing robot that can move over ropes steadily and easily.
+* The robot is equipped with a mechanism to adjust the rope tension, which may change over time.
+* Rope climbing robots have diverse applications, including detecting faults in voltage transmission lines, transferring necessities during disasters, 
+  and recording events from different angles.
+* These robots can inspect wire ropes at heights that are dangerous for humans, making them a safer alternative for maintenance and inspection tasks.
+* The rope climbing bot uses motorized rollers and a leadscrew to climb ropes, reducing the need for manual labor.  
 
 ![image](https://user-images.githubusercontent.com/130633402/232557713-c432a600-10e3-4e0c-af4f-a21d6dc97734.png)
 
-  In rope climbing robot two aspects are especially important grip on the rope and smoothness while movement .
-  These two characteristics are important to carry a weight with a robot and easily maintain a overall stability of the robot .
-  The design presented here for rope climmbing is a wheel based system since they are highly and easy to build
+In rope climbing robots, grip on the rope and smoothness of movement are critical factors for carrying weight and maintaining overall stability. The design presented in this project features a wheel-based system due to its high efficiency and ease of construction.
 
+## Importance of Rope Walking Bot/Climbing bot;
 
-## Importance of Rope Walking Bot/Walking bot:
-* Though not humanoid in form, machines with flexible behavior and a few humanlike physical attributes have been developed for industry.
-* These are capable of doing the tasks that sometimes a human fail to do so.
-* These can be used effectively in the military services or defense ministry in passing the materials assets from one place to another during a mission.
-* They can be built as a toy for children for entertainment purposes. 
-
+* Reduce manual labor: Rope climbing/walking bots can reduce the need for manual labor, which can be physically demanding and dangerous in certain 
+  situations.
+* Access difficult areas: These bots can access difficult areas that are either too high or too hazardous for humans to reach, making them ideal for 
+  inspection and maintenance tasks.
+* Efficiency: Rope climbing/walking bots can complete tasks faster and more efficiently than humans, improving overall productivity.
+* Accuracy: These bots can be programmed to perform precise movements and measurements, ensuring accurate results.
+* Safety: Rope climbing/walking bots can operate in hazardous environments, reducing the risk of accidents or injuries to human workers.
+* Cost-effective: Over time, these bots can provide significant cost savings by reducing the need for manual labor and improving efficiency.
+* Diverse applications: Rope climbing/walking bots have diverse applications, including industrial inspection, search and rescue operations, military 
+  operations, and more.
 
 ### FEW EXAMPLES/IMAGES OF THE ROPE-WALKING BOT
 ![WhatsApp Image 2023-04-16 at 18 16 25](https://user-images.githubusercontent.com/130392149/232313378-13419c29-b182-404d-b04e-3aedceae74ac.jpg)
@@ -58,6 +56,7 @@ https://www.thomasnet.com/articles/machinery-tools-supplies/pneumatic-actuators/
 https://www.instructables.com/circuits/arduino/projects/
 
 https://grabcad.com/
+
 
 
 
