@@ -21,5 +21,5 @@
 
 # Problem definition
 
-Design a semi-automatic Rope climbing bot, which can climb vertically along the rope, it should be portable, and user-friendly and it should consist of a sensor that detects the obstacles in its path. The bot Should be as compact as possible and made of any lighter material to reduce its weight and be safe for children. The bot has to detect the obstacles in its path and has to alert the user and this bot should be completed within a span of 4 months.
-the up and down motion of the bot has to be controlled by a remote. The project is expected to cost less than 5000 rs. It has to carry a weight less than of 150 gms. the overall weight of the bot should be less than 4 kg.
+We need to design a semi-automatic rope climbing bot that climbs vertically along the rope and detects obstacles using a sensor. It should be portable, user-friendly, and made of lightweight materials for safety. The bot needs to be compact and able to alert the user when it detects obstacles in its path. It should be completed within four months, cost less than 5000 Rs, and weigh less than 4 kg with a carrying capacity of less than 150 gms.
+The bot's up and down motion should be controlled by remote, and we need to ensure we use high-quality materials that are strong and durable. We'll optimize the design to make it as small and lightweight as possible, without compromising functionality or safety.
