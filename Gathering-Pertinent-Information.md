@@ -28,8 +28,6 @@ Robots can also make music, monitor shorelines for dangerous predators, help wit
 * The rope climbing bot uses motorized rollers and a leadscrew to climb ropes, reducing the need for manual labor.  
 
 ![image](https://user-images.githubusercontent.com/130633402/232557713-c432a600-10e3-4e0c-af4f-a21d6dc97734.png)
-![robot](https://user-images.githubusercontent.com/130633402/233974408-64da4b3b-b1c1-400e-ab0f-14cf4071e4d3.jpg)
-
 
 In rope climbing robots, grip on the rope and smoothness of movement are critical factors for carrying weight and maintaining overall stability. The design presented in this project features a wheel-based system due to its high efficiency and ease of construction.
 
@@ -49,6 +47,8 @@ In rope climbing robots, grip on the rope and smoothness of movement are critica
 ### FEW EXAMPLES/IMAGES OF THE ROPE-WALKING BOT
 ![WhatsApp Image 2023-04-16 at 18 16 25](https://user-images.githubusercontent.com/130392149/232313378-13419c29-b182-404d-b04e-3aedceae74ac.jpg)
 ![WhatsApp Image 2023-04-16 at 18 16 25](https://user-images.githubusercontent.com/130392149/232313421-bd502ed1-be3e-4906-a233-d38d7621a1b0.jpg)
+![robot](https://user-images.githubusercontent.com/130633402/233974575-4e65bada-11ef-40b8-b34e-2ee087c479c4.jpg)
+
 
 REFERENCE:--
 https://www.arrow.com/en/research-and-events/articles/ultrasonic-sensors-how-they-work-and-how-to-use-them-with-arduino
