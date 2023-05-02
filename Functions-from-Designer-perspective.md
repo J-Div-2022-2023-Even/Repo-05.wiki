@@ -1,4 +1,6 @@
-| Functions from Designer perspective | 
+| Functions from a Designer perspective | 
 | ------------- | 
-| Content Cell  |
-| Content Cell  | 
+| To stop when the obstacles are found |
+| To move up and down | 
+| To control the on and of condition   | 
+| To alert the user   | 
