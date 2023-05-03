@@ -7,16 +7,16 @@
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
 Portable | 7 | 0' | + | Datum | +
-Durability | 7 | 0' | + | Datum | +
+Durability | 7 | 0' | + | Datum | 0
 Ease of use | 8 | ++ | ++ | Datum | +
 Aesthetic | 6 | + | - | Datum | 0
 Weight | 8 | + | + | Datum | +
 Safety | 9 | + | + | Datum | +
 Smooth Movement | 10 | 0 | ++ | Datum | +
 To stop when sensed | 4 | + | + | Datum | +
-Score (+) |   | 43 | 60 | 0 | 53 
+Score (+) |   | 43 | 60 | 0 | 46 
 Score (-) |   | 0 | -5 | 0 | 0 
-Total | 59 | 44 | 55 | 0 | 53
+Total | 59 | 44 | 55 | 0 | 46
 
 <!--EndFragment-->
 </body>
