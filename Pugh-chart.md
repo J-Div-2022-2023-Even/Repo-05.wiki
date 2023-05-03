@@ -15,7 +15,7 @@ Weight | 8 | + | + | Datum | +
 Safety | 9 | 0 | + | Datum | +
 Move | 10 | + | ++ | Datum | +
 To stop when sensed | 4 | + | + | Datum | +
-Score(+) |   | 51 | 60 | 0 | 59 
+Score(+) |   | 51 | 60 | 0 | 53 
 Score (-) |   | 7 | -5 | 0 | 0 
 Total | 50 | 51 | 55 | 0 | 53
 
