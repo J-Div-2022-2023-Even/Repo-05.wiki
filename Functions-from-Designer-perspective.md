@@ -5,3 +5,4 @@
 | 3 | To control the on and of condition   | 
 | 4 | To alert the user   | 
 | 5 | To detect the obstacles  | 
+| 6 | To carry loads |
