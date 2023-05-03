@@ -1,4 +1,3 @@
-
 # Pugh chart
 
 <html>
