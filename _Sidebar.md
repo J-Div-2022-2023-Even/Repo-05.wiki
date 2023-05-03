@@ -6,10 +6,10 @@
 - [3. PROBLEM DEFINATION](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/(2)-Problem-Definition#problem-definition)
 
 ### 4. CONCEPT GENERATION ###
-- [4.1 FUNCTIONS FORM USER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
-- [4.1 FUNCTIONS FORM DESIGNER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
-- [4.2 FUNCTION TREE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-tree)
-- [4.3 MORPHOLOGICAL CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Morphological-chart)
+- ### [4.1 FUNCTIONS FORM USER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
+- ### [4.1 FUNCTIONS FORM DESIGNER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
+- ### [4.2 FUNCTION TREE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-tree)
+- ### [4.3 MORPHOLOGICAL CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Morphological-chart)
 - #### 4.4 GENERATED CONCEPTS ####
     - ### [CONCEPT 1:](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/DESIGN-1)
 
