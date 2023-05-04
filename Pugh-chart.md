@@ -13,9 +13,9 @@ Aesthetic | 6 | + | - | Datum | 0 | - |
 Weight | 8 | + | + | Datum | 0 | - |
 Safety | 9 | + | ++ | Datum | + | 0 |
 Smooth Movement | 10 | 0 | ++ | Datum | + | + |
-Score (+) |   | 43 | 45 | 0 | 38 | 25 |
+Score (+) |   | 39 |  | 0 | 34 | 25 |
 Score (-) |   | 0 | -6 | 0 | 0 | 14 |
-Total | 59 | 44 | 39 | 0 | 38| 11 |
+Total | 59 | 39 |  | 0 | 34 | 11 |
 
 <!--EndFragment-->
 </body>
