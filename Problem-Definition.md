@@ -12,7 +12,7 @@
 | 10 | Should the machine use multiple colors? | at least 2 colors |   |  | ✓   | 
 | 11 | What is the budget of the bot? | Rs: 5000 |   |   |✓   | 
 | 12 | Does it have to contain a sensor? | yes |     ✓ | |  | 
-| 13 | How man functions it than to perform? | 2 functions |   |   |✓   | 
+| 13 | How many functions it has to perform? | 2 functions |   |   |✓   | 
 | 14 | What should be the speed of the bot? | Minimum the speed | ✓  |   |   | 
 | 15 | Do you need an up-climbing bot or a down-climbing bot? | Up |   |   |  ✓ |
 | 16 | Does it has to be one-directional? | yes |   |   | ✓  | 
