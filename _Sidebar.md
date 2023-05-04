@@ -26,6 +26,6 @@
 - ### [PUGH CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Pugh-chart)
 - ### [ ED-3](https://docs.google.com/spreadsheets/d/1-wtQK2UMXbb5Ktyi9Qj36E-POcg8cT8v/edit#gid=1312770203)
 - ### [FUNCTION CLUSTERING](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-Clustering)
-- ### [SUB SYTEMS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SUB-SYSTEMS)
+- ### [SUB SYSTEMS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SUB-SYSTEMS)
 
 
