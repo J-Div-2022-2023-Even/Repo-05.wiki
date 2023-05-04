@@ -1,4 +1,4 @@
-| Sl NO | Functions from a Designer perspective | 
+| Sl NO | Functions from a Designer perspective |
 |-----| ------------- | 
 | 1 | To stop when the obstacles are found |
 | 2 | To move up and down | 
