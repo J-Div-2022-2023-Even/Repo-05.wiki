@@ -8,10 +8,10 @@
 | 1 | To increases the friction between the rope and wheels | Gripping | Clamping | 
 | 2 | To carry the loads | Basket | Platform |  Pallet  | |
 | 3 | For the mobility of the bot | Pulley wheels | Crawler | Sheave | 
-| 4 | Power Source| Battery | Solar | DC power source |  DC power
+| 4 | Power Source| Battery | Solar | DC power source |
 | 5 | ON and OFF indication | Mobile phone | Remote controller | Wired controlled | Wireless transmission|
-| 6 | To stop and give indication when obstacles is found | Infrared | Ultrasonic | IR sensors   | 
-| 7 | For steady speed | DC | Stepper motor | TT motor | DC motor 
+| 6 | To stop and give indication when obstacles is found | IR sensors  | Ultrasonic sensor |   | 
+| 7 | For steady speed | DC motor  | Stepper motor | TT motor | 
 | 8 | To give alert when obstacles is found | LED's | Buzzer | LED Screens |  |
 
 <!--EndFragment-->
