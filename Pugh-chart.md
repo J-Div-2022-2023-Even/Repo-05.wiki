@@ -15,7 +15,7 @@ Safety | 9 | + | + | Datum | + | 0 |
 Smooth Movement | 10 | 0 | +| Datum | + | + |
 Score (+) |   | 39 | 41 | 0 | 34 | 25 |
 Score (-) |   | 0 | -6 | 0 | 0 | 14 |
-Total | 59 | 39 | 35 | 0 | 34 | 11 |
+Total | 55 | 39 | 35 | 0 | 34 | 11 |
 
 <!--EndFragment-->
 </body>
