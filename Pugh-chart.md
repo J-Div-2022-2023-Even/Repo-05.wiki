@@ -13,7 +13,6 @@ Aesthetic | 6 | + | - | Datum | 0 | - |
 Weight | 8 | + | + | Datum | 0 | - |
 Safety | 9 | + | ++ | Datum | + | 0 |
 Smooth Movement | 10 | 0 | ++ | Datum | + | + |
-To stop when sensed | 4 | + | + | Datum | + | 0 |
 Score (+) |   | 43 | 45 | 0 | 38 | 25 |
 Score (-) |   | 0 | -6 | 0 | 0 | 14 |
 Total | 59 | 44 | 39 | 0 | 38| 11 |
