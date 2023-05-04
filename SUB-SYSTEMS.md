@@ -4,21 +4,21 @@
 
 MOVEMENT OF BOT  | LOAD CARRIER  | DETECTION 
 -- | -- | --
-Spatial |   |  
-Data |   |  
-Material |   |  
+Spatial |   |   | |
+Data |   | YES |
+Material | YES  |  |
 
 LOAD CARRIER  | MOVEMENT OF BOT  | DETECTION 
 -- | -- | --
 Spatial |   |  
-Data |   |  
-Material |   | 
+Data | YES  |  
+Material |  YES | 
 
 DETECTION   | MOVEMENT OF BOT  | LOAD CARRIER 
 -- | -- | --
 Spatial |   |  
-Data |   |  
-Material |   | 
+Data | YES  |  
+Material |   |  YES
 
 <!--EndFragment-->
 </body>
