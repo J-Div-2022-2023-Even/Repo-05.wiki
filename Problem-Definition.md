@@ -21,10 +21,15 @@
 
 
 
-# Problem definition
+# Problem definition 1.1
+**Objectives**: This project aims to design a semi-automatic rope climbing bot that climbs vertically along the rope and detects obstacles using a sensor. The design must be portable, user-friendly, and aesthetically pleasing, while also being made of lightweight, high-quality materials for safety. The bot should be optimized to be as small and lightweight as possible, without compromising functionality or safety. 
 
-**Objectives**: The objective of this project is to design a semi-automatic rope climbing bot that climbs vertically along the rope and detects obstacles using a sensor. The design must be portable, user-friendly, and aesthetically pleasing, while also being made of lightweight, high-quality materials for safety. The bot should be optimized to be as small and lightweight as possible, without compromising functionality or safety. 
-
+# Problem definition 1.2
 **Constraints**: The project must be completed within three months and cost less than 5000 Rs. The bot must weigh less than 1.5 kg and have a carrying capacity of less than 150 gms.
 
-**Function**: It must be able to alert the user when it detects obstacles in its path, and its up and down motion should be controlled by remote.
+# Problem definition 1.3
+**Function**: It must be able to alert the user when it detects obstacles in its path, and its up and down motion should be controlled by a remote.
+
+
+# Problem definition 1.4
+We need to design a semi-automatic rope climbing bot that climbs vertically along the rope and detects obstacles using a sensor. It should be portable, user-friendly, and made of lightweight materials for safety, and we need to ensure we use high-quality materials that are strong and durable. The bot should be aesthetically pleasing as possible. We'll optimize the design to make it as small and lightweight as possible, without compromising functionality or safety.  It should be completed within three months, cost less than 5000 Rs, and weigh less than 1.5 kg with a carrying capacity of less than 150 gms. The bot needs to be compact and able to alert the user when it detects obstacles in its path. The bot's up-and-down motion should be controlled by a remote.
