@@ -27,6 +27,8 @@ Robots can also make music, monitor shorelines for dangerous predators, help wit
 * These robots can inspect wire ropes at heights that are dangerous for humans, making them a safer alternative for maintenance and inspection tasks.
 * The rope climbing bot uses motorized rollers and a leadscrew to climb ropes, reducing the need for manual labor.  
 
+*The rope climbing robot uses wheels powered by the DC motors for climbing the vertical rope. It can traverse horizontal ropes as well. The springs attached to the wheels are used for passive clinging of the robot to the rope.
+
 ![image](https://user-images.githubusercontent.com/130633402/232557713-c432a600-10e3-4e0c-af4f-a21d6dc97734.png)
 
 In rope climbing robots, grip on the rope and smoothness of movement are critical factors for carrying weight and maintaining overall stability. The design presented in this project features a wheel-based system due to its high efficiency and ease of construction.
