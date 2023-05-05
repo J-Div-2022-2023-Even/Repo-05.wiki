@@ -12,7 +12,7 @@ Ease of use | 8 | ++ | 0 | Datum | + | + |
 Aesthetic | 6 | + | - | Datum | 0 | - |
 Weight | 8 | + | + | Datum | 0 | - |
 Safety | 9 | + | + | Datum | + | 0 |
-Smooth Movement | 10 | 0 | +| Datum | + | + |
+To move | 10 | 0 | +| Datum | + | + |
 Score (+) |   | 39 | 41 | 0 | 34 | 25 |
 Score (-) |   | 0 | -6 | 0 | 0 | 14 |
 Total | 55 | 39 | 35 | 0 | 34 | 11 |
