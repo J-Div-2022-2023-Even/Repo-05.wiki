@@ -28,7 +28,7 @@
 **Constraints**: The project must be completed within three months and cost less than 5000 Rs. The bot must weigh less than 1.5 kg and have a carrying capacity of less than 150 gms.
 
 # Problem definition 1.3
-**Function**: It must be able to alert the user when it detects obstacles in its path, and its up and down motion should be controlled by a remote.
+**Function**: It must be able to alert the user when it detects obstacles in its path, and its up-and-down motion should be controlled by a remote.
 
 
 # Problem definition 1.4
