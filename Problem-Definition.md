@@ -8,7 +8,7 @@
 | 6 | How should be the motion of the bot?| Smooth movement | ✓ |
 | 7 | Do you want the bot to carry lighter or heavier things? | Lighter | ✓ |   |   |  
 | 8 | On what basis will the bot be used? | Climbing, weightlifting, and also might be used as a cutter. |   |   ✓   |  
-| 9 | What should be the weight of the bot? | Less than 1 kg |   |  |  ✓   | 
+| 9 | What should be the weight of the bot? | Less than 1.5 kg |   |  |  ✓   | 
 | 10 | Should the machine use multiple colors? | At least 2 colors |   |  | ✓   | 
 | 11 | What is the budget of the bot? | Rs: 5000 |   |   |✓   | 
 | 12 | Does it have to contain a sensor? | Yes |     ✓ | |  | 
@@ -25,6 +25,6 @@
 
 **Objectives**: The objective of this project is to design a semi-automatic rope climbing bot that climbs vertically along the rope and detects obstacles using a sensor. The design must be portable, user-friendly, and aesthetically pleasing, while also being made of lightweight, high-quality materials for safety. The bot should be optimized to be as small and lightweight as possible, without compromising functionality or safety. 
 
-**Constraints**: The project must be completed within three months and cost less than 5000 Rs. The bot must weigh less than 1 kg and have a carrying capacity of less than 150 gms.
+**Constraints**: The project must be completed within three months and cost less than 5000 Rs. The bot must weigh less than 1.5 kg and have a carrying capacity of less than 150 gms.
 
 **Function**: It must be able to alert the user when it detects obstacles in its path, and its up and down motion should be controlled by remote.
