@@ -19,8 +19,8 @@ Material | YES  |  |
 LOAD CARRIER  | MOVEMENT OF BOT  | DETECTION 
 -- | -- | --
 Spatial |   |  
-Data | YES  |  
-Material |  YES | 
+Data |   |  |
+Material |  YES | YES | 
 
 -------
 DETECTION   | MOVEMENT OF BOT  | LOAD CARRIER 
