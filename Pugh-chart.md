@@ -10,12 +10,12 @@ Portable | 7 | 0 | + | Datum | + | 0 |
 Durability | 7 | 0 | + | Datum | 0 | + |
 Ease of use | 8 | ++ | 0 | Datum | + | + |
 Aesthetic | 6 | + | - | Datum | 0 | - |
-Weight | 8 | + | + | Datum | 0 | - |
+Weight | 8 | + | + | Datum | 0 | + |
 Safety | 9 | + | + | Datum | + | 0 |
 To move | 10 | 0 | +| Datum | + | + |
-Score (+) |   | 39 | 41 | 0 | 34 | 25 |
-Score (-) |   | 0 | -6 | 0 | 0 | 14 |
-Total | 55 | 39 | 35 | 0 | 34 | 11 |
+Score (+) |   | 39 | 41 | 0 | 34 | 27 |
+Score (-) |   | 0 | -6 | 0 | 0 | -6 |
+Total | 55 | 39 | 35 | 0 | 34 | 21 |
 
 <!--EndFragment-->
 </body>
