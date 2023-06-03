@@ -70,17 +70,18 @@
 ----
 - ### PARTS USED
 
-- #### [PART 1]
-- #### [PART 2]
-- #### [PART 3]
-- #### [PART 4]
-- #### [PART 5]
-- #### [PART 6]
-- #### [PART 7]
-- #### [PART 8]
-- #### [PART 9]
-- #### [PART 10]
-
+- #### [PART 1](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/c868ea69-2f98-4c8a-a197-3cc0d72f8653)
+- #### [PART 2](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/8aca92db-01fb-4b36-8103-3a5616125233)
+- #### [PART 3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d9d59635-6323-4b48-9fa3-9fd014181d1c)
+- #### [PART 4](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/4c4ca923-1db9-4204-8946-03000fbcd507)
+- #### [PART 5](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/11234d32-947c-438f-86dd-473214159d43)
+- #### [PART 6](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/464bcf81-939d-464f-8b64-0e9f008ce8c5)
+- #### [PART 7](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/62054bee-ddc8-4058-9694-de7448613070)
+- #### [PART 8](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/70fd3289-121d-4d01-8489-466c90599634)
+- #### [PART 9](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d9a8f798-eb47-477c-bf06-bc427010207b)
+- #### [PART 10](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/fc21e685-07b9-4824-b733-4211010c1099)
+- #### [PART 11](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/c0fc2f8f-f6ca-4e8b-849b-7e78d02076a4)
 ----
+
 
 
