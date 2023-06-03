@@ -67,15 +67,20 @@
 - #### [MODEL]
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
-
+----
 - ### PARTS USED
 
-- #### [CIRCUIT DIAGRAM]
-- #### [CIRCUIT DIAGRAM]
-- #### [CIRCUIT DIAGRAM]
-- #### [CIRCUIT DIAGRAM]
+- #### [PART 1]
+- #### [PART 2]
+- #### [PART 3]
+- #### [PART 4]
+- #### [PART 5]
+- #### [PART 6]
+- #### [PART 7]
+- #### [PART 8]
+- #### [PART 9]
+- #### [PART 10]
 
-
-
+----
 
 
