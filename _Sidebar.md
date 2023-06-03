@@ -30,6 +30,9 @@
 - ### [SUB SYSTEMS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SUB-SYSTEMS)
 
 ### 6. VIRTUAL IMPLEMENTATION ### 
-- ( https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/6.-VIRTUAL-IMPLEMENTATION )
+- ### [6.1. 3D MODELS OF THE CONCEPT](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/6.-VIRTUAL-IMPLEMENTATION) 
+- ### [6.2. CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/6.-VIRTUAL-IMPLEMENTATION)
+- ### [6.3. FLOW-CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/6.-VIRTUAL-IMPLEMENTATION)
+- ### [6.4. BILL OF COMPONENTS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/6.-VIRTUAL-IMPLEMENTATION)
 
 
