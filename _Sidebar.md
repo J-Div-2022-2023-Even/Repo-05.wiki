@@ -34,7 +34,6 @@
 - ### [SUB SYSTEMS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SUB-SYSTEMS)
 ------
 ### 6. VIRTUAL IMPLEMENTATION ###
-----
  ### 6.1. MOVING UNIT
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6de3e80c-d9c0-426e-b2cb-6af67fea13bd)
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12dc16ad-fee9-498b-ac1d-da69fe262dce)
@@ -59,7 +58,7 @@
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
 ----
-### PARTS USED
+### PARTS USED:
 - #### [PART 1](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/c868ea69-2f98-4c8a-a197-3cc0d72f8653)
 - #### [PART 2](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/8aca92db-01fb-4b36-8103-3a5616125233)
 - #### [PART 3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d9d59635-6323-4b48-9fa3-9fd014181d1c)
