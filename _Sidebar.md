@@ -57,7 +57,7 @@
 ---- 
 ### OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
-- #### [MODEL]
+- #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/71fa90c5-acc5-41ae-a371-7ed9023de228)
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
 ----
@@ -77,6 +77,7 @@
 - #### [PART 13 - breadboard](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d15d830e-c970-4448-9402-542a41af8cfa)
 - #### [PART 14 - IR sensor](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6c66eee4-7b78-4376-ae84-c12c492d4364)
 ----
+
 
 
 
