@@ -41,14 +41,9 @@
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
 ----
-
  ### 6.2. LOAD CARRYING
-- #### [CIRCUIT DIAGRAM]
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/071d1004-9410-4896-9b10-5ebd80030daf)
-- #### [FLOW CHART]
-- #### [BILL OF MATERIAL]
 ----
-
  ### 6.3. INDICATION UNIT
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12e1d596-033d-43ca-a7cd-44f10e385383)
 - #### [MODEL 1 - GREEN LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/0822fedb-ac00-42a3-a22a-501b22d569cf)
@@ -57,19 +52,14 @@
 - #### [MODEL 4 - IR SENSOR](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/51749a76-e68e-4f85-8104-f8869076727d)
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
-
-
 ---- 
-
 ### OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
-
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
 - #### [MODEL]
 - #### [FLOW CHART]
 - #### [BILL OF MATERIAL]
 ----
 ### PARTS USED
-
 - #### [PART 1](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/c868ea69-2f98-4c8a-a197-3cc0d72f8653)
 - #### [PART 2](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/8aca92db-01fb-4b36-8103-3a5616125233)
 - #### [PART 3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d9d59635-6323-4b48-9fa3-9fd014181d1c)
