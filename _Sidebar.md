@@ -42,9 +42,6 @@
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/a5ede005-8329-4dd3-bd7f-a0af40695b4e)
 
 - #### [BILL OF MATERIAL]
-## 6.4. BILL OF COMPONENTS ##
-| SL.No | COMPONENTS                     | DESCRIPTION   | QUANTITY |
-| ----- | ------------------------------ | ------------- | -------- |
 ----
  ### 6.2. LOAD CARRYING
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/071d1004-9410-4896-9b10-5ebd80030daf)
