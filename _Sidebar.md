@@ -60,7 +60,8 @@
 ### OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/71fa90c5-acc5-41ae-a371-7ed9023de228)
-- #### [FLOW CHART]
+- #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/38846336-8859-4af4-b732-cf14affc8e52)
+
 - #### [BILL OF MATERIAL]
 ----
 ### PARTS USED:
