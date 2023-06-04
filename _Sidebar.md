@@ -80,7 +80,9 @@
 - #### [PART 12 - arduino](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/7318ec06-feb8-40e1-b1f5-ad599e8b1d7d)
 - #### [PART 13 - breadboard](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d15d830e-c970-4448-9402-542a41af8cfa)
 - #### [PART 14 - IR sensor](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6c66eee4-7b78-4376-ae84-c12c492d4364)
+- #### [PART 15 - mid panel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/b5ff8534-05f5-4b02-b510-dfb3d96c03a0)
 ----
+
 
 
 
