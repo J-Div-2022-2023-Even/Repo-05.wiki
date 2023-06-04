@@ -50,8 +50,7 @@
 - #### [MODEL 2 - RED LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/925b9f93-22a2-45ee-9ac5-0f5a3f2107f4)
 - #### [MODEL 3 - BUZZER](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3bc11fea-74de-4437-96db-b7bb4945c6d9)
 - #### [MODEL 4 - IR SENSOR](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/51749a76-e68e-4f85-8104-f8869076727d)
-- #### [FLOW CHART]
-![flochart](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/89d71de6-f5d3-4837-8c2f-cf7727d91174)
+- #### [FLOW CHART](![flochart](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/89d71de6-f5d3-4837-8c2f-cf7727d91174))
 
 - #### [BILL OF MATERIAL]
 ---- 
