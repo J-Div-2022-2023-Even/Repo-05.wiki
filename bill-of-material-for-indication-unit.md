@@ -11,3 +11,4 @@
 |   6   |   Buzzer                   | - | 1  | - |
 |   7   |   Arduino mega 2560                  |- |  1 | -|
 |   8   |   Adaptor                  |connector used to connect the data source with our created views | 1 |- |
+|   9   |    Red LED                  |  used to stop DC Motor  |    1     |-|
