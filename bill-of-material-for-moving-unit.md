@@ -8,6 +8,4 @@
 |   3   |       Pulley          | Wheel(diameter-  )                     |    3     | Steel                                    |
 |   4   |       Shaft           | receives its power directly from motor |    3     | Mild Steel                               | 
 |   5   |       DC Motor        | converts electrical energy into mechanical energy| 1 | - |
-|   6   |       
-|   7   |
-|   8   |
+     
