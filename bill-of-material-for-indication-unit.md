@@ -3,11 +3,11 @@
 ## 6.4. BILL OF COMPONENTS ##
 | SL.No | COMPONENTS            |              DESCRIPTION               | QUANTITY | Materials with which the part is made of | 
 | ----- | ----------------------| -------------------------------------- | -------- | ---------------------------------------- |
-|   1   |     IR Sensor                  |   |       |                                  |
-|   2   |   LEDs                    |                        |         |                                    |
-|   3   |   Breadboard                    |                     |         |                                   |
-|   4   |  Resistor                     | |        |                                | 
-|   5   |   Resistor                    | |  | |
-|   6   |   Buzzer                   | |  | |
-|   7   |   Arduino                   | |  | |
-|   8   |   Adaptor                  | |  | |
+|   1   |     IR Sensor                  |   |     1  |                                  |
+|   2   |   LEDs                    |                        |    2     |                                    |
+|   3   |   Breadboard                    |                     |  1       |                                   |
+|   4   |  Resistor                     | 1k resistor |   1     |                                | 
+|   5   |   Resistor                    | 100 ohms resistor | 2 |       |
+|   6   |   Buzzer                   |  | 1  | |
+|   7   |   Arduino                   | |  1 | |
+|   8   |   Adaptor                  | | 1 | |
