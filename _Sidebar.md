@@ -1,4 +1,5 @@
 ### *Wiki Pages* ###
+
 --------
 - ### [Home](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki)
 - ### [TEAM INFO](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Introduction)
@@ -38,7 +39,8 @@
  ### 6.1. MOVING UNIT
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6de3e80c-d9c0-426e-b2cb-6af67fea13bd)
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12dc16ad-fee9-498b-ac1d-da69fe262dce)
-- #### [FLOW CHART]
+- #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/a5ede005-8329-4dd3-bd7f-a0af40695b4e)
+
 - #### [BILL OF MATERIAL]
 ----
  ### 6.2. LOAD CARRYING
