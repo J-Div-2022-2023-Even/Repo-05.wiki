@@ -16,8 +16,8 @@
        =  1.95 * 9.81
        = 19.1295 N
 ------
-#### torque = mass * perpendicular dist * fos
+#### torque = mass * perpendicular dist * factor of safety
         = 1.95 * 8.5 * 1.5
         = 24.8625 kg-cm
 -------
-## FOR TORQUE OF 24.8265 kg-cm THE SELECTED MOTOR IS A DC MOTOR OF 12V OF 30 RPM
+## FOR TORQUE OF 24.8265 kg-cm THE SELECTED MOTOR IS A DC MOTOR OF 12V, 30 RPM working at a current of 300 mA
