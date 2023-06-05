@@ -83,12 +83,10 @@
 - #### [PART 15 - mid panel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/b5ff8534-05f5-4b02-b510-dfb3d96c03a0)
 ----
 
-
-
-### 5. MOTOR SIZING ###
+### 7. MOTOR SIZING ###
 [motor sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
 
-
+----
 
 
 
