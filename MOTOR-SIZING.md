@@ -14,7 +14,7 @@
 -----
 #### force = mass * gravity
        =  1.95 * 9.81
-       = 19.1295 N
+       = 19.1295 KN
 ------
 #### torque = mass * perpendicular dist * factor of safety
         = 1.95 * 8.5 * 1.5
