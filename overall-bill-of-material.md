@@ -13,12 +13,14 @@
 |   10   |      left and right Sheet       |160* 250 mm (l*b)| 2 | - |
 |   11   |      Top and bottom sheet       |160* 180 mm (l*b)| 1 | - |
 |   12  |  Pallet                     |  160 * 100(l* b)         |     1  |       -                           |
-|   13  |     IR Sensor                  | -  |     1  |       AT2560            |
+|   13  |     IR Sensor                  | -  |     2  |       AT2560            |
 |   14   |  Green LED                  |  used to indicate the movement of bot   |    1     |-|
 |   15   |   Breadboard                    |     -                |  1       |  -         |
 |   16   |  Resistor                     | 1k resistor |   1     |       -                         | 
-|   17   |   Resistor                    | 100 ohms resistor | 2 |  -     |
+|   17   |   Resistor                    | 220 ohms resistor | 1 |  -     |
 |   18   |   Buzzer                   | - | 1  | - |
 |   19   |   Arduino mega 2560                  |- |  1 | -|
 |   20   |   Adaptor                  |connector used to connect the data source with our created views | 1 |- |
 |   21   |    Red LED                  |  used to stop DC Motor  |    1     |-|
+|   22 |   Resistor                    | 330 ohms resistor | 1 |  -     |
+|   23   |   transistor                    | NPN transistor  BC337 | 1 |  -     |
