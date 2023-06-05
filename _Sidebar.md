@@ -82,13 +82,13 @@
 - #### [PART 14 - IR sensor](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6c66eee4-7b78-4376-ae84-c12c492d4364)
 - #### [PART 15 - mid panel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/b5ff8534-05f5-4b02-b510-dfb3d96c03a0)
 - #### [PART 16 - buzzer](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/4da2f082-bec0-48fd-8e65-70f89734e88b)
+- #### [PART 17 - red led](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/5d76c6e1-7cc5-42f3-934a-9d7c76019d3f)
 ----
 
 ### 7. MOTOR SIZING ###
 [motor sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
 
 ----
-
 
 
 
