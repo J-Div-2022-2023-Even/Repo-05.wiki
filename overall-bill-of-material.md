@@ -13,7 +13,7 @@
 |   10   |      left and right Sheet       |160* 250 mm (l*b)| 2 | - |
 |   11   |      Top and bottom sheet       |160* 180 mm (l*b)| 1 | - |
 |   12  |  Pallet                     |  160 * 100(l* b)         |     1  |       -                           |
-|   13  |     IR Sensor                  | -  |     2  |       AT2560            |
+|   13  |     IR Sensor                  | AT2560    |     2  |                  |
 |   14   |  Green LED                  |  used to indicate the movement of bot   |    1     |-|
 |   15   |   Breadboard                    |     -                |  1       |  -         |
 |   16   |  Resistor                     | 1k resistor |   1     |       -                         | 
