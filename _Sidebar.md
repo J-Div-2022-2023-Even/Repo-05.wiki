@@ -85,7 +85,8 @@
 
 
 
-
+### 5. MOTOR SIZING ###
+[motor sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
 
 
 
