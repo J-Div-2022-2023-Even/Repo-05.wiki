@@ -41,12 +41,12 @@
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12dc16ad-fee9-498b-ac1d-da69fe262dce)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/a5ede005-8329-4dd3-bd7f-a0af40695b4e)
 
-- #### [BILL OF MATERIAL]
+- #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-moving-unit)
 ----
  ### 6.2. LOAD CARRYING
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/071d1004-9410-4896-9b10-5ebd80030daf)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/512e8b8a-1dab-47cf-8c69-3d4ebfdafcc4)
-
+- #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-load-carrying-unit)
 ----
  ### 6.3. INDICATION UNIT
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12e1d596-033d-43ca-a7cd-44f10e385383)
@@ -56,7 +56,7 @@
 - #### [MODEL 4 - IR SENSOR](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/51749a76-e68e-4f85-8104-f8869076727d)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/25503fae-692b-448e-8376-f3022f4d3060)
 
-- #### [BILL OF MATERIAL]
+- #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-indication-unit)
 ---- 
 ### OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
@@ -66,7 +66,7 @@
 - #### [BILL OF MATERIAL]
 ----
 ### PARTS USED:
-- #### [PART 1 - left and right pannel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/9fdab788-ff0d-4391-83f4-c1b2e659efe8)
+- #### [PART 1 - left and right panel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/9fdab788-ff0d-4391-83f4-c1b2e659efe8)
 - #### [PART 2 - shaft of motor](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/8aff3da7-4e06-472a-8a60-152ec4f47146)
 - #### [PART 3 - input ](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a79b1ca6-e020-4764-b828-fa30eee1d96c)
 - #### [PART 4 - big gear](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3c51a814-1617-43f6-8bb4-ae3a60f7854c)
