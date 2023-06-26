@@ -90,8 +90,6 @@
 
 ----
 ### 8. PHYSICAL IMPLEMENTATION
-[SPRINT 1](
-
 
 
 
