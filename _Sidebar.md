@@ -97,4 +97,3 @@
 
 * [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-3)
 
-* [SPRINT-4](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-4)
