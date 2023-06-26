@@ -70,7 +70,7 @@
 - #### [PART 2 - shaft of motor](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/8aff3da7-4e06-472a-8a60-152ec4f47146)
 - #### [PART 3 - input ](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a79b1ca6-e020-4764-b828-fa30eee1d96c)
 - #### [PART 4 - big gear](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3c51a814-1617-43f6-8bb4-ae3a60f7854c)
-- #### [PART 5 - back pannel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a21ae00f-176c-42c5-95ea-f23d06278de5)
+- #### [PART 5 - back panel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a21ae00f-176c-42c5-95ea-f23d06278de5)
 - #### [PART 6 - green led](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/5da80f5e-8b28-4741-8485-287a637a1853)
 - #### [PART 7 - pallet](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a27984e7-4149-44db-9ead-a67db4c7287f)
 - #### [PART 8 - pully wheel](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/4268a421-2cc2-46c9-bba5-51983b2a0055)
