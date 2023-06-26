@@ -89,7 +89,7 @@
 [motor sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
 
 ----
-### 8. [PHYSICAL IMPLEMENTATION]
+### 8. PHYSICAL IMPLEMENTATION
 
 
 
