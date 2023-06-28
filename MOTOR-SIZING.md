@@ -20,4 +20,4 @@
         = 1.95 * 3 * 1.5
         = 8.775 kg-cm
 -------
-## FOR TORQUE OF 24.8265 kg-cm THE SELECTED MOTOR IS A DC MOTOR OF 12V, 30 RPM working at a current of 300 mA
+## FOR TORQUE OF 8.775 kg-cm THE SELECTED MOTOR IS A DC MOTOR OF 12V, 30 RPM working at a current of 300 mA
