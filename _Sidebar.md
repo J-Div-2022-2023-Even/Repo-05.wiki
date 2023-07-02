@@ -1,4 +1,4 @@
-* ### *Wiki Pages* ###
+### **Wiki Pages**
 
 --------
 - ### [Home](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki)
@@ -86,7 +86,7 @@
 ----
 
 ### 7. MOTOR SIZING ###
-[motor sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
+- [MOTOR SIZING](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING)
 
 ----
 ### 8. PHYSICAL IMPLEMENTATION
