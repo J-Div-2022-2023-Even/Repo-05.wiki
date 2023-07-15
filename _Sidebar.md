@@ -97,3 +97,5 @@
 
 * [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-3)
 
+### 9.FINAL MODEL
+* [FINAL MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/FINAL-MODEL)
