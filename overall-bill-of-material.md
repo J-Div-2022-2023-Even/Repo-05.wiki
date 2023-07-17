@@ -20,11 +20,11 @@
 |   17   |    Red LED                  |  detect movement of bot  |    1     |-|
 |   18   |   Buzzer                   | - | 1  | - |
 |   19   |   Arduino mega 2560                  |- |  1 | -|
-|   20      |    Nuts and Bolts       ||150||
+|   20      |    Nuts and Bolts       ||160||
 |    21     |      Aluminium rod                    |6mm,20cm|3||
 |     22    |    L-Clamp                       |1/2' and 1'|21||
 |   23      |      Jumper wire                     ||40||
-|     24    |     Washer                      ||||
-|     25    |Feviquick||||
+|     24    |     Washer                      ||30||
+|     25    |Feviquick||10||
 |     26    |                           ||||
 |     27    |                           ||||
