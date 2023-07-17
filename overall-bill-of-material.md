@@ -25,6 +25,5 @@
 |     22    |    L-Clamp                       |1/2' and 1'|21||
 |   23      |      Jumper wire                     ||40||
 |     24    |     Washer                      ||30||
-|     25    |Feviquick||10||
-|     26    |                           ||||
-|     27    |                           ||||
+|     25    |Feviquick||1||
+
