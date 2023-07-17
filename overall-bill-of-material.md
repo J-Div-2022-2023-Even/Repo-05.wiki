@@ -1,10 +1,10 @@
 ## 6.4. BILL OF COMPONENTS ##
 | SL.No | COMPONENTS            |              DESCRIPTION               | QUANTITY | Materials with which the part is made of | 
 | ----- | ----------------------| -------------------------------------- | -------- | ---------------------------------------- |
-|   1   |       Big Gear        | outer diameter-61mm, inner diameter-0.6mm |    1     | plastic                                   |
+|   1   |       Big Gear        | outer diameter-61mm, inner diameter-0.6mm |     2    | plastic                                   |
 |   2   |       Small Gear      | 40 mm diameter                       |    1     | plastic                                    |
-|   3   |       Pulley          | Wheel(diameter-6mm, length-60mm    )                     |    3     | wood                                  |
-|   4   |       Shaft of motor         | diameter-6mm, length-85mm |    1     | -               
+|   3   |       Pulley          | Wheel(diameter-6mm, length-60mm    )                     |    3     | acrylic                                |
+|   4   |       Adaptor        |      5V,2A for Aurdino |    1     | -               
 |   5   |       Shaft of pulley| diameter-6mm,length-180mm| 1 |-|
 |   6   |       DC Motor        | converts electrical energy into mechanical energy| 1 | - |
 |   7   |      Front Sheet       |180 * 252 (l * b)| 1 | - |
@@ -20,7 +20,6 @@
 |   17   |   Resistor                    | 220 ohms resistor | 1 |  -     |
 |   18   |   Buzzer                   | - | 1  | - |
 |   19   |   Arduino mega 2560                  |- |  1 | -|
-|   20   |   Adaptor                  |connector used to connect the data source with our created views | 1 |- |
-|   21   |    Red LED                  |  used to stop DC Motor  |    1     |-|
-|   22 |   Resistor                    | 330 ohms resistor | 1 |  -     |
-|   23   |   transistor                    | NPN transistor  BC337 | 1 |  -     |
+|   20   |   Adaptor                  |    12V,3A for Motor   | 1 |- |
+|   21   |    Red LED                  |  detect movement of bot  |    1     |-|
+
