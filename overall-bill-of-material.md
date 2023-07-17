@@ -10,16 +10,16 @@
 |   7   |      Front Sheet       |180 * 252 (l * b)| 1 | - |
 |   8   |      Back Sheet       | outer- 250* 180* 0.8(b* l* t), inner- 165.1* 54.35* 10mm (b* l* t)| 1 | - |
  |   9   |      Mid part       |150* 260 mm (l* b), motor hole-10mm,shaft of pulley hole- 6mm| 1 | - |
-|   10   |      left and right Sheet       |160* 250 mm (l*b)| 2 | - |
+|   10   |      Left and Right Sheet       |160* 250 mm (l*b)| 2 | - |
 |   11   |      Top and bottom sheet       |160* 180 mm (l*b)| 1 | - |
 |   12  |  Pallet                     |  160 * 100(l* b)         |     1  |       -                           |
 |   13  |     IR Sensor                  | AT2560    |     2  |                  |
-|   14   |  Green LED                  |  used to indicate the movement of bot   |    1     |-|
+|   14   |  Blue LED                  |  Used to indicate the movement of bot   |    1     |-|
 |   15   |   Breadboard                    |     -                |  1       |  -         |
-|   16   |  Resistor                     | 1k resistor |   1     |       -                         | 
-|   17   |   Resistor                    | 220 ohms resistor | 1 |  -     |
+|   16   |   Adaptor                  |    12V,3A for Motor   | 1 |- |
+|   17   |    Red LED                  |  detect movement of bot  |    1     |-|
 |   18   |   Buzzer                   | - | 1  | - |
 |   19   |   Arduino mega 2560                  |- |  1 | -|
-|   20   |   Adaptor                  |    12V,3A for Motor   | 1 |- |
-|   21   |    Red LED                  |  detect movement of bot  |    1     |-|
+|         |                           ||||
+|         |                           ||||
 
