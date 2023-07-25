@@ -4,4 +4,3 @@ Control Unit:
 
 ![sprint31](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130578928/7df4a4f8-e2f0-4536-8b94-a710f2c609d7)
 
-![s3 1](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130578928/f3d4cc55-d58d-49d3-ac72-bb794eed31cc)
