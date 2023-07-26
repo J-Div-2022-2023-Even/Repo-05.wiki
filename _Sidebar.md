@@ -88,3 +88,6 @@ PARTS USED:
 
 10. POSTER
 - [POSTER](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/POSTER)
+
+11.Embodied energy
+- [Embodied energy](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Emboided-energy)
