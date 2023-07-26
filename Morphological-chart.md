@@ -10,8 +10,8 @@
 | 3 | For the mobility of the bot | Pulley wheels | Crawler | Sheave | 
 | 4 | Power Source| Battery | Solar | DC power source |
 | 5 | ON and OFF indication | Mobile phone | Remote controller | Wired controlled | Wireless transmission|
-| 6 | To stop and give indication when obstacles is found | IR sensors  | Ultrasonic sensor |   | 
-| 7 | For steady speed | DC motor  | Stepper motor | TT motor | 
+| 6 | To stop and give indication when obstacles is found | IR sensors  | IR sensor |   | 
+| 7 | For steady speed | DC motor  | Stepper motor |
 | 8 | To give alert when obstacles is found | LED's | Buzzer | LED Screens |  |
 
 <!--EndFragment-->
