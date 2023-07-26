@@ -7,4 +7,3 @@
 
 ### SPRINT-3
 ![i1](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/8b7fac9d-a46c-4435-9b67-2da7e24c2b94)
-![i2](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/31d7b755-1107-486c-b983-5118e08f5c8d)
