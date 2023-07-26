@@ -12,8 +12,8 @@
 - ### [PROBLEM DEFINITION](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Problem-Definition)
 --------
 ### 4. CONCEPT GENERATION ###
-- ### [4.1 FUNCTIONS FORM USER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
-- ### [4.1 FUNCTIONS FORM DESIGNER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
+- ### [4.1 FUNCTIONS FROM USER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
+- ### [4.1 FUNCTIONS FROM DESIGNER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
 - ### [4.2 FUNCTION TREE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-tree)
 - ### [4.3 MORPHOLOGICAL CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Morphological-chart)
 --------
@@ -40,7 +40,6 @@
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6de3e80c-d9c0-426e-b2cb-6af67fea13bd)
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12dc16ad-fee9-498b-ac1d-da69fe262dce)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/a5ede005-8329-4dd3-bd7f-a0af40695b4e)
-
 - #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-moving-unit)
 ----
  ### 6.2. LOAD CARRYING
@@ -55,14 +54,12 @@
 - #### [MODEL 3 - BUZZER](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3bc11fea-74de-4437-96db-b7bb4945c6d9)
 - #### [MODEL 4 - IR SENSOR](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/51749a76-e68e-4f85-8104-f8869076727d)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/25503fae-692b-448e-8376-f3022f4d3060)
-
 - #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-indication-unit)
 ---- 
 ### OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
 - #### [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
 - #### [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/71fa90c5-acc5-41ae-a371-7ed9023de228)
 - #### [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/38846336-8859-4af4-b732-cf14affc8e52)
-
 - #### [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/overall-bill-of-material#64-bill-of-components)
 ----
 ### PARTS USED:
