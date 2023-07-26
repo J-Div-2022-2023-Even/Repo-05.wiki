@@ -1,6 +1,6 @@
-### EMBOIDED ENERGY CALCULATION
+EMBOIDED ENERGY CALCULATION
 
-## EMBOIDED ENERGY ##
+EMBOIDED ENERGY : -
 
 
 | Consumable |    |   |   Specification   | |  | Quantity |       | Total |        |    Unit Emboided Energy     | Total Emboided Energy  |
