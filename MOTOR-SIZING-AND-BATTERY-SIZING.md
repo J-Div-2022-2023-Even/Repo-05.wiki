@@ -8,9 +8,8 @@
 | GEAR (3) | 0.1kg |
 | AURDINO | 0.040kg|
 | BREADBOARD | 0.1kg |
-|FRONT AND BACK SHEET | 0.030kg |
-|BOX | 1.33kg |
-| Total Mass | 2.26 kg |
+|BOX | 0.65kg |
+| Total Mass | 1.49 kg |
 -----
 ### BATTERY SIZING
 |    COMPONENTS | SPECIFICATION |
