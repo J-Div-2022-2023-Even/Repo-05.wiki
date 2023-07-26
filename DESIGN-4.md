@@ -1,6 +1,5 @@
 
-
 Divya Rokkadakatti
 --
 
-![concept 4 divya](https://user-images.githubusercontent.com/130392149/235974987-223c6604-4d96-41eb-81ea-ecd3a60e053b.jpg)
+![concept 4 divya](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/0fbfe6c5-393b-4765-8179-60d1a85ccd47)
