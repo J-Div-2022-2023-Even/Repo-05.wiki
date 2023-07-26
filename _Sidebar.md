@@ -42,7 +42,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-load-carrying-unit)
 
 6.3. INDICATION UNIT
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12e1d596-033d-43ca-a7cd-44f10e385383)
+- [CIRCUIT DIAGRAM]![image](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3c78664e-488b-4a1c-94d3-73c96d43e238)
 - [MODEL 1 - GREEN LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/0822fedb-ac00-42a3-a22a-501b22d569cf)
 - [MODEL 2 - RED LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/925b9f93-22a2-45ee-9ac5-0f5a3f2107f4)
 - [MODEL 3 - BUZZER](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3bc11fea-74de-4437-96db-b7bb4945c6d9)
@@ -51,7 +51,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-indication-unit)
 
 OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/6e5bdb2a-4955-4ecb-be34-c330e9ca8793)
+- [CIRCUIT DIAGRAM]![image](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/ab926f76-fe7c-4a81-97a4-04f49fbe4094)
 - [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130578928/b1e4919c-0003-494d-9a57-d6a79e055504)
 - [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/38846336-8859-4af4-b732-cf14affc8e52)
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/overall-bill-of-material#64-bill-of-components)
