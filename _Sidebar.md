@@ -42,7 +42,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-load-carrying-unit)
 
 6.3. INDICATION UNIT
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/55cd37dd-7ffc-4095-b39a-a6137b062fb4)
+- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/a493fb23-7e38-4388-8d97-1351be7b1e1d)
 - [MODEL 1 - GREEN LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/0822fedb-ac00-42a3-a22a-501b22d569cf)
 - [MODEL 2 - RED LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/925b9f93-22a2-45ee-9ac5-0f5a3f2107f4)
 - [MODEL 3 - BUZZER](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3bc11fea-74de-4437-96db-b7bb4945c6d9)
@@ -81,7 +81,7 @@ PARTS USED:
 8. PHYSICAL IMPLEMENTATION
 - [SPRINT-1](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-1)
 - [SPRINT-2](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-2)
-- [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-3)
+- [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/72b8f980-c7c0-405f-bb65-73b1369bc6d9)
 
 9. FINAL MODEL
 - [FINAL MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/FINAL-MODEL)
