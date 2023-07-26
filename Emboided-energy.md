@@ -1,5 +1,1 @@
-| Consumable    | Specifications according to BOM |       |           |           |           | Qty | Total  |           | Unit Embodied energy |       | Total embodied energy in MJ |          | Percentage change on employing alternative |
-|---------------|---------------------------------|-------|-----------|-----------|-----------|-----|--------|-----------|----------------------|-------|-----------------------------|----------|--------------------------------------------|
-|               | Length                          | Width | Thickness | Volume    | Weight    |     | Volume | Weight    | MJ/m^3               | MJ/kg |                             |          |                                            |
-| Foam board    | 0.37                            | 0.16  | 0.008     | 0.0004736 | 0.0293632 | 3   | /      | 0.0880896 | /                    | 85    |                             | 7.48716  | 87.76                                      |
-|               | 0.37                            | 0.25  | 0.008    | 0.00074   | 0.04588   | 2   | /      | 0.09176   | /                    | 85    |
+| Consumable | Specification | Quantity | Total | Unit Emboided Energy | Mj/Kg | Total Emboided Energy |
