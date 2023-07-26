@@ -3,8 +3,13 @@
 ## EMBOIDED ENERGY ##
 
 
-| Consumable |    |   ||   Specification   |   | Quantity |       | Total |        |    Unit Emboided Energy         | Total Emboided Energy |
+| Consumable |    |   |   Specification   | |  | Quantity |       | Total |        |    Unit Emboided Energy     | Total Emboided Energy  |
 |            | length | Width | Thickness | Volume | Weight |     y    |   Volume  |  Weight      |     Mj/m^3    |   Mj/kg       |                       |
 | Foam Board |  
-| 1) Back and front| 
-| 2) Middle part   |   
+| 1) Back and front| 0.25 | 0.18 | 0.008 | 3.6*10^-4 | 0.02232 | 2 | 7.2*10^-4 | 0.04464 | 100 | - | 4.464 |
+| 2) Middle part   | 0.25 | 0.16 | 0.008 | 3.2*10^-4 | 0.01984 | 3 | 9.6*10*-4 | 0.05952 | 100 | - | 5.952 |
+| 3) Top and Bottom | 0.18| 0.18 | 0.008 | 2.5*10^-4 | 0.01607 | 2 | 5.1*10^-4 | 0.03214 | 100 | - | 3.214 |
+| 4) Pallet        | 0.1 | 0.19 | 1 | 0.019 | 1.178 | 1 | 0.019 | 1.178 | 100 | - | 117.8 
+| Acrylic Sheet   |
+|                | 0.07 | - | 0.01 | 0.0007 | 0.84 | 3 | 0.0021| 2.52 | 200 | - | 0.42 | 
+|                | 0.05 | - | 0.005 | 0.00025 | 0.3 | 6 | 0.00015 | 1.8 | 200 | - | 0.03 |
