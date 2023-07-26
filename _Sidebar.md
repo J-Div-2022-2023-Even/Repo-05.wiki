@@ -76,6 +76,7 @@ PARTS USED:
 - [PART 17 - blue led](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/cfec4a09-f691-4970-8132-9e8560110b8c)
 
 7. MOTOR SIZING AND BATTERY SIZING
+- [Battery sizing](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/BATTERY-SIZING)
 - [CALCULATIONS](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/MOTOR-SIZING-AND-BATTERY-SIZING)
 
 8. PHYSICAL IMPLEMENTATION
