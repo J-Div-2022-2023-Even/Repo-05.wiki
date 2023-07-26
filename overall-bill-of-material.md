@@ -3,7 +3,7 @@
 | ----- | ----------------------| -------------------------------------- | -------- | ---------------------------------------- |
 |   1   |       Big Gear        | outer diameter-61mm, inner diameter-0.6mm |     2    | plastic                                   |
 |   2   |       Small Gear      | 40 mm diameter                       |    1     | plastic                                    |
-|   3   |       Pulley          | Wheel(diameter-6mm, length-60mm    )                     |    3     | acrylic                                |
+|   3   |       Pulley  (p-1)        | Wheel(diameter-10mm, length-60mm  , radius )                     |    3     | acrylic                                |
 |   4   |       Adaptor        |      5V,2A for Aurdino |    1     | -               
 |   5   |       Shaft of pulley| diameter-6mm,length-180mm| 1 |-|
 |   6   |       DC Motor        | converts electrical energy into mechanical energy| 1 | - |
