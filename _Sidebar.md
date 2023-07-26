@@ -1,6 +1,7 @@
-Wiki Pages
---------
-- [Home](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki)
+--------------------------------------------------------------------------------------------------------------------------------------------------------                                                                       
+                                                                   Wiki Pages
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+- [Home](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki)                                                                                         
 - [O.ED](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/0.ED)
 
 2. GATHERING PERTINENT INFORMATION
@@ -10,8 +11,8 @@ Wiki Pages
 - [PROBLEM DEFINITION](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Problem-Definition)
 
 4. CONCEPT GENERATION
-- [4.1 FUNCTIONS FROM USER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
-- [4.1 FUNCTIONS FROM DESIGNER PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
+- [4.1 FUNCTIONS FROM USER'S PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-user-perspective)
+- [4.1 FUNCTIONS FROM DESIGNER'S PERSPECTIVE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-from-Designer-perspective)
 - [4.2 FUNCTION TREE](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Functions-tree)
 - [4.3 MORPHOLOGICAL CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/Morphological-chart)
 
