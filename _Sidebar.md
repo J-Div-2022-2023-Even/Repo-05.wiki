@@ -37,7 +37,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-moving-unit)
 
 6.2. LOAD CARRYING
-- [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/071d1004-9410-4896-9b10-5ebd80030daf)
+- [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130578928/f09acb0c-11d7-4ce6-851c-a8d88f3ffcba)
 - [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/512e8b8a-1dab-47cf-8c69-3d4ebfdafcc4)
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-load-carrying-unit)
 
