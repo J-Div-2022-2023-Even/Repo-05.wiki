@@ -31,7 +31,7 @@ Wiki Pages
 6. VIRTUAL IMPLEMENTATION
 
 6.1. MOVING UNIT
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/94ce4294-49bd-433e-9c05-f5f2d07fbc9a)
+- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/d002d2f2-ba03-41dc-9e07-7e4c13b65299)
 - [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/12dc16ad-fee9-498b-ac1d-da69fe262dce)
 - [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/a5ede005-8329-4dd3-bd7f-a0af40695b4e)
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-moving-unit)
@@ -42,7 +42,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-load-carrying-unit)
 
 6.3. INDICATION UNIT
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3c78664e-488b-4a1c-94d3-73c96d43e238)
+- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/55cd37dd-7ffc-4095-b39a-a6137b062fb4)
 - [MODEL 1 - GREEN LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/0822fedb-ac00-42a3-a22a-501b22d569cf)
 - [MODEL 2 - RED LED](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/925b9f93-22a2-45ee-9ac5-0f5a3f2107f4)
 - [MODEL 3 - BUZZER](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/3bc11fea-74de-4437-96db-b7bb4945c6d9)
@@ -51,7 +51,7 @@ Wiki Pages
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/bill-of-material-for-indication-unit)
 
 OVERALL FLOWCHART, CIRCUIT DIAGRAM, AND BILL OF MATERIAL
-- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/ab926f76-fe7c-4a81-97a4-04f49fbe4094)
+- [CIRCUIT DIAGRAM](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/c8f657df-67da-44e8-a4a9-b85dde8100cd)
 - [MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130578928/b1e4919c-0003-494d-9a57-d6a79e055504)
 - [FLOW CHART](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/38846336-8859-4af4-b732-cf14affc8e52)
 - [BILL OF MATERIAL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/overall-bill-of-material#64-bill-of-components)
