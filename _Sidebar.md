@@ -83,7 +83,8 @@ PARTS USED:
 8. PHYSICAL IMPLEMENTATION
 - [SPRINT-1](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-1)
 - [SPRINT-2](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/SPRINT-2)
-- [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130392149/72b8f980-c7c0-405f-bb65-73b1369bc6d9)
+- [SPRINT-3](https://github.com/J-Div-2022-2023-Even/Repo-05/assets/130633402/d5acc0a2-06fa-4304-922c-92c88c901681)
+
 
 9. FINAL MODEL
 - [FINAL MODEL](https://github.com/J-Div-2022-2023-Even/Repo-05/wiki/FINAL-MODEL)
